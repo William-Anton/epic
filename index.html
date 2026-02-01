@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        * {
+            font-family: sans-serif;
+        }
+
+        body {
+            background-color: #b5daaaff;
+            background-repeat: no-repeat;
+            background-size: cover;
+        }
+
+        input[type=button] {
+            background-color: red;
+            border: none;
+            color: white;
+            padding: auto;
+            text-align: center;
+            text-decoration: none;
+            display: inline-block;
+            font-size: 16px;
+            cursor: pointer;
+            margin: auto;
+            border-radius: 15px;
+            height: 100px;
+            width: 300px;
+            font-family: Impact, Haettenschweiler, Franklin Gothic Bold, Charcoal, Helvetica Inserat, Bitstream Vera Sans Bold, Arial Black, sans serif;
+            font-size: xx-large;
+            letter-spacing: 3px;
+            transition-duration: .2s;
+
+        }
+
+        input[type=button]:hover {
+            background-color: darkred;
+            transform: scale(1.05);
+        }
+
+        h3 {
+            margin-top: 20%;
+            text-align: center;
+        }
+
+        .container {
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            width: 90%;
+            height: 100%;
+            margin: auto;
+        }
+    </style>
+
+    <title>Sex Site</title>
+</head>
+
+<body>
+
+    <script>
+        function play() {
+            var audio = document.getElementById("audio");
+            audio.play();
+            document.body.style.backgroundImage = "url(https://c.tenor.com/py4yxjBVLLcAAAAC/tenor.gif)";
+            document.getElementById('buttonio').style.display = 'none';
+            document.getElementById('texto').style.display = 'none';
+            setTimeout(() => {
+                document.body.style.backgroundImage = "none";
+                alert("get fucked lmao")
+                window.close()
+            }, 1300);
+
+        }
+    </script>
+
+<h1></h1>
+    <div class="container">
+        <h3 id="texto">Sex button: <br> click for Sex</h3>
+        <input type="button" id="buttonio" value="SEX" onclick="play()">
+    </div>
+    <audio id="audio" src="https://static.wikia.nocookie.net/freddy-fazbears-pizza/images/7/72/Xscream3.ogg/"></audio>
+
+    <script src="script.js"></script>
+    <!-- <script src="second.js"></script> -->
+</body>
+
+</html>
